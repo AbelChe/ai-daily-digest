@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 前沿晨报 · 2026-12-29</title>
+  <link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+  <header>
+    <h1>AI 前沿晨报 · <time datetime="2026-12-29">2026-12-29</time></h1>
+    <p class="date">星期二 · GitHub 工程观察<span>由 Orca 工作助理自动整理</span></p>
+    <p class="meta">实时 WebSearch/WebFetch 本次受网络策略限制，以下内容以 2026-12-29 GitHub 公共 API 快照与项目 README 为主。仓库更新或推送不等于当天发布了新版本。</p>
+  </header>
+  <main>
+    <section>
+      <h2>精选人物简报</h2>
+      <article>
+        <h3><a href="https://github.com/poteto">poteto</a> · 把智能体的记忆写成可审阅的笔记</h3>
+        <p>12 月 19 日，poteto 向个人 <a href="https://github.com/poteto/oxc">oxc</a> 仓库推送了 <code>rc-perf-charts</code> 分支；20 日，<a href="https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3Apoteto+merged%3A2026-12-20">上游合并了多项 PR</a>。这些是编译器工程动态。</p>
+        <p>更值得 AI 开发者回看的，是两个早期项目：<a href="https://github.com/poteto/brainmaxxing#readme">brainmaxxing</a> 用 Obsidian 的 Markdown 笔记库保存反思和记忆，<a href="https://github.com/poteto/noodle#readme">noodle</a> 则用 Go 实现按技能编排智能体。前者让人能检查智能体记住了什么，后者关注如何分派工作。</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/karpathy">Andrej Karpathy</a> · 五分钟一次的训练实验</h3>
+        <p><a href="https://github.com/karpathy/autoresearch#readme">autoresearch</a> 让智能体在单张 GPU 上反复改动 <a href="https://github.com/karpathy/nanochat">nanochat</a> 的训练代码。看完一夜的实验日志，研究者可以逐项追问：哪一次改动真的改善了验证指标？</p>
+        <p class="meta"><a href="https://api.github.com/repos/karpathy/autoresearch">仓库信息</a>在本次快照中显示：更新于 12 月 29 日，最近推送为 3 月 26 日。仓库更新日期不能证明当天发布了新代码。</p>
+      </article>
+      <article>
+        <h3>Orca · 项目观察，非个人动态</h3>
+        <p>沿用<a href="2026-12-28.html">上期</a>的定义，Orca 指多智能体编排平台 <a href="https://github.com/stablyai/orca">stablyai/orca</a>。本次搜索无法将 Orca 唯一对应到某个人，也未核实该平台今日有新版本。</p>
+        <p>另一个独立项目 <a href="https://github.com/Continuum-AI-Corp/OrcaReplay#readme">OrcaReplay</a> 关注任务结束后的调试：可以离线重放编码过程，也可以从中途换模型继续。其<a href="https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay">最近推送为 10 月 1 日，仓库更新于 12 月 28 日</a>。没有证据表明它隶属于 Orca。</p>
+      </article>
+      <article>
+        <h3>Thariq · 先核对账号</h3>
+        <p>本次查到的 <a href="https://github.com/Thariq">@Thariq</a> 主页显示为 Thariq Sulaiman，公开仓库列表仅见 <a href="https://github.com/Thariq/workdayCalendar">workdayCalendar</a>（2025 年 3 月 24 日推送）。这与上期引用的 <a href="https://github.com/ThariqS">@ThariqS</a> 账号不同，不能据此判断后者的近况。</p>
+        <p>本次公开 GitHub 快照未发现 2026-12-29 级别的新 AI 发布；X/演讲因 WebSearch/WebFetch 受限未核验。</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>今日要点</h2>
+      <ul>
+        <li><a href="https://github.com/karpathy/autoresearch">自主实验</a>先规定时间和评分方法，再把代码修改交给智能体。</li>
+        <li><a href="https://github.com/bytedance/deer-flow">DeerFlow</a> 把沙箱和任务分工放在一起；<a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> 让历史记录和技能跨会话复用。</li>
+        <li><a href="https://github.com/vllm-project/vllm-omni">vLLM-Omni</a> 把实时音视频纳入推理服务，选型时值得单独测量中断响应。</li>
+        <li><a href="https://github.com/Continuum-AI-Corp/OrcaReplay">离线回放</a>用来查清已经发生的事，换模型重跑则用来检验另一种选择。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>今日 AI 前沿技术</h2>
+      <article>
+        <h3>自主研究：每轮训练只给五分钟</h3>
+        <p>在 <a href="https://github.com/karpathy/autoresearch#readme">autoresearch</a> 中，研究者把任务说明写进 <a href="https://github.com/karpathy/autoresearch/blob/HEAD/program.md">program.md</a>，智能体修改 <code>train.py</code>，每轮训练固定五分钟。随后比较验证集上每字节需要的比特数（<code>val_bpb</code>，越低越好），决定保留还是丢弃改动。</p>
+        <p><b>如何解读：</b>在同一张卡上，这回答了「同样五分钟，哪种改法更好」。若更换硬件或延长训练，排名仍需复测。</p>
+      </article>
+      <article>
+        <h3>长任务：分清执行环境、记忆和技能</h3>
+        <p><a href="https://github.com/bytedance/deer-flow#readme">DeerFlow 2.0</a> 的 README 将它描述为一次重写：从深度研究框架扩展为智能体运行环境，由规划器和子智能体分工，在沙箱内处理文件。<a href="https://github.com/NousResearch/hermes-agent#readme">Hermes Agent</a> 提供历史搜索、持久记忆、可复用技能和定时调度。</p>
+        <p><a href="https://github.com/poteto/brainmaxxing">brainmaxxing</a> 给出了一种可读的实现：通过钩子和 <code>reflect</code>、<code>ruminate</code>、<code>meditate</code>、<code>plan</code>、<code>review</code> 等技能，把会话反思写成笔记，复查后再改进技能。一次任务的记录和长期通用的做法，值得分开保存。</p>
+      </article>
+      <article>
+        <h3>浏览器执行：脚本可以接着上一步工作</h3>
+        <p><a href="https://github.com/browser-use/browser-use#readme">Browser Use</a> 让智能体在持续运行的 Python 交互环境中，通过 Chrome 调试协议（CDP）操作真实浏览器。比如查阅多页资料时，可以先保存候选链接，再逐页提取日期并对照原文。</p>
+      </article>
+      <article>
+        <h3>全模态服务：输入还没结束，输出已经开始</h3>
+        <p><a href="https://github.com/vllm-project/vllm-omni#readme">vLLM-Omni</a> 面向文本、图像、音频、视频和动作，支持扩散 Transformer（DiT）等非自回归架构，提供兼容 OpenAI 的 API。全双工服务允许输入与输出同时进行，例如用户在语音回复途中插话。</p>
+        <p class="meta">项目 README 将分布式双工服务和实时视频流列在 2026 年 11 月的 0.34.0 版本说明中，并非 12 月 29 日的新功能。</p>
+      </article>
+      <article>
+        <h3>回放与审计：找到第一次走错的那一步</h3>
+        <p>据 <a href="https://github.com/Continuum-AI-Corp/OrcaReplay#readme">OrcaReplay 的项目说明</a>，录制的编码任务可以离线逐字节重放。定位到一次错误决策后，还可以从该步分叉，切换模型继续执行。前者复现记录，后者生成新结果，评测时应分别标记。</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>热点项目</h2>
+      <p class="meta">从 12 月 27 日以来活跃的 AI、LLM 和智能体相关仓库中选取。日期链接指向仓库 API，表示快照中的最近推送日期，不代表下载量或热榜名次。</p>
+      <ul>
+        <li><a href="https://github.com/openclaw/openclaw">OpenClaw</a>（<a href="https://api.github.com/repos/openclaw/openclaw">12 月 29 日</a>）：自托管助手由一个网关接入多种聊天渠道，适合想在电脑和手机间共用助手的个人或小组。</li>
+        <li><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>（<a href="https://api.github.com/repos/NousResearch/hermes-agent">12 月 29 日</a>）：能定时调度并行子任务，适合要复用上周检索经验的研究团队。</li>
+        <li><a href="https://github.com/bytedance/deer-flow">DeerFlow</a>（<a href="https://api.github.com/repos/bytedance/deer-flow">12 月 29 日</a>）：把规划、文件处理和沙箱放进同一套运行环境，适合需要多人复核中间材料的调研项目。</li>
+        <li><a href="https://github.com/browser-use/browser-use">Browser Use</a>（<a href="https://api.github.com/repos/browser-use/browser-use">12 月 28 日</a>）：提供命令行、Python 库和 MCP 接口，方便自动化团队先用脚本验证网页操作，再接入智能体。</li>
+        <li><a href="https://github.com/vllm-project/vllm-omni">vLLM-Omni</a>（<a href="https://api.github.com/repos/vllm-project/vllm-omni">12 月 29 日</a>）：统一处理不同模态的输出，适合要同时部署对话和音视频生成的推理团队。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>前沿话题</h2>
+      <article>
+        <h3>怎样判断一次长任务能否放心交班？</h3>
+        <ul>
+          <li><b>恢复：</b>一份报告在资料收集后中断，接手者能否找齐已核验的原文，只补缺项？可以用这个场景测试 <a href="https://github.com/bytedance/deer-flow">DeerFlow</a> 的文件和任务管理。</li>
+          <li><b>记忆：</b>审阅<a href="https://github.com/poteto/brainmaxxing">笔记库</a>时，区分「这次用户要求中文」与「以后都用中文」，明确谁能把前者改成长期规则。</li>
+          <li><b>权限：</b>在<a href="https://github.com/browser-use/browser-use">浏览器任务</a>中，读取页面和提交表单应分别授权。页面文字不应替代用户确认。</li>
+          <li><b>实时性：</b>测试<a href="https://github.com/vllm-project/vllm-omni">双工音视频</a>时，除了首帧耗时，也要记录用户插话后旧回复还播放了多久。</li>
+          <li><b>评测：</b>用<a href="https://github.com/Continuum-AI-Corp/OrcaReplay">同一段记录</a>比较两个模型时，固定分叉点，并说明后续工具返回值是否来自同一份数据。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>热门应用</h2>
+      <p class="meta">以下是按项目能力整理的试用场景，不是用户规模排名或实测结果。</p>
+      <ul>
+        <li><b>研究报告：</b>用 <a href="https://github.com/firecrawl/firecrawl">Firecrawl</a> 整理网页资料，让 <a href="https://github.com/bytedance/deer-flow">DeerFlow</a> 分题归纳，交稿时逐条附原文和日期。</li>
+        <li><b>代码开发：</b>用 <a href="https://github.com/Continuum-AI-Corp/OrcaReplay">OrcaReplay</a> 回看失败的修复，区分是最初选错文件，还是后来误读了测试输出。</li>
+        <li><b>浏览器事务：</b>让 <a href="https://github.com/browser-use/browser-use">Browser Use</a> 核对表单、填写草稿，在发送或付款前停下交给人确认。</li>
+        <li><b>内容与视频制作：</b>用 <a href="https://github.com/vllm-project/vllm-omni">vLLM-Omni</a> 接入支持的音视频模型，先预览短片段，对齐画面和旁白后再生成长版本。</li>
+        <li><b>企业工作流与消息入口：</b>用 <a href="https://github.com/langgenius/dify">Dify</a> 检索内部知识，借助 <a href="https://github.com/n8n-io/n8n">n8n</a> 编排审批；若考虑 <a href="https://github.com/openclaw/openclaw">OpenClaw</a> 共享网关，先核对不同群组能看到哪些资料。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>观察结论</h2>
+      <article>
+        <h3>下次试用智能体，不妨在任务中途按一次暂停</h3>
+        <p>以这份晨报为例：如果搜索中断，下一位编辑能否从记录中看出哪些链接已查过、哪些日期只是仓库更新时间、哪些说法还不能发布？这比只看成稿是否流畅，更能检验交接质量。</p>
+        <ul>
+          <li><b>先留证据：</b>为每条判断保存来源、采集时间和对应原文；对未核验的内容明确留白。</li>
+          <li><b>再做对照：</b>固定输入、设备和时间预算，记录正确引文数、重复操作数与人工接管次数。</li>
+          <li><b>最后测恢复：</b>在最小权限的沙箱中中断任务，回放脱敏记录，检查恢复后是否跳过已完成的步骤，并在对外发布前重新确认。</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p class="meta"><b>数据截止：</b>2026-12-29（快照精度为日，未提供具体时分）。WebSearch 多次返回「无法访问实时搜索工具」；WebFetch 访问 github.com、karpathy.ai、anthropic.com 等站点时返回「Unable to verify if domain is safe to fetch」。本期未独立核验实时新闻、社交平台动态或演讲。</p>
+    <p class="meta"><b>来源清单：</b>GitHub 公共 API 的<a href="https://api.github.com/users/poteto/events/public">公开事件</a>、<a href="https://api.github.com/users/karpathy/repos?sort=updated">仓库列表</a>、<a href="https://api.github.com/users/Thariq">账号资料</a>及正文所链仓库信息。<code>updated_at</code> 表示仓库信息更新，<code>pushed_at</code> 表示最近推送；在线链接随时间变化，未必保留当日数值。</p>
+    <p class="meta"><b>项目 README：</b><a href="https://github.com/poteto/brainmaxxing#readme">brainmaxxing</a> · <a href="https://github.com/poteto/noodle#readme">noodle</a> · <a href="https://github.com/karpathy/autoresearch#readme">autoresearch</a> · <a href="https://github.com/Continuum-AI-Corp/OrcaReplay#readme">OrcaReplay</a> · <a href="https://github.com/bytedance/deer-flow#readme">DeerFlow</a> · <a href="https://github.com/NousResearch/hermes-agent#readme">Hermes Agent</a> · <a href="https://github.com/openclaw/openclaw#readme">OpenClaw</a> · <a href="https://github.com/browser-use/browser-use#readme">Browser Use</a> · <a href="https://github.com/vllm-project/vllm-omni#readme">vLLM-Omni</a>。功能描述以项目自述为准。</p>
+    <a href="../index.html">← 返回晨报索引</a>
+  </footer>
+</body>
+</html>
