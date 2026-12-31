@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 前沿晨报 · 2026-12-31</title>
+  <link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+  <header>
+    <h1>AI 前沿晨报 · <time datetime="2026-12-31">2026-12-31</time></h1>
+    <p class="date">星期四 · 工程与产品观察<span>由 Orca 工作助理整理</span></p>
+    <p class="meta">本期以公开项目发布记录、提交记录和仓库说明为证据；发布日期、最近推送与仓库信息更新时间分别标注，不把它们混为一谈。</p>
+  </header>
+  <main>
+    <section>
+      <h2>精选人物简报</h2>
+      <article>
+        <h3><a href="https://github.com/poteto">poteto</a> · 近期公开活动主要在工程协作</h3>
+        <p>GitHub 公开事件流目前可见的最近事件到 12 月 22 日：包括加入 React Compiler，以及在 Oxc 的 PR 上参与协作；12 月 20 日有多项 Oxc PR 合并记录。这个活动流没有显示 12 月 31 日的新 AI 发布。</p>
+        <p><a href="https://github.com/poteto/brainmaxxing">brainmaxxing</a> 和 <a href="https://github.com/poteto/noodle">noodle</a> 仍是值得参考的智能体记忆与技能编排项目，但仓库最近推送分别为 2026 年 2 月 27 日、3 月 19 日。不能用仓库页面今日的更新时间代替代码发布日期。</p>
+        <p class="meta"><a href="https://api.github.com/users/poteto/events/public?per_page=100">公开事件记录</a> · <a href="https://api.github.com/repos/poteto/brainmaxxing">brainmaxxing 仓库元数据</a> · <a href="https://api.github.com/repos/poteto/noodle">noodle 仓库元数据</a></p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/karpathy">Andrej Karpathy</a> · 暂无可确认的新代码发布</h3>
+        <p>本次 GitHub 公开事件查询未返回近期事件。公开仓库的最近推送时间也没有随仓库信息刷新而改变：<a href="https://api.github.com/repos/karpathy/nanochat">nanochat</a> 为 9 月 7 日，<a href="https://api.github.com/repos/karpathy/autoresearch">autoresearch</a> 为 3 月 26 日。社交平台上的当日发言因实时搜索不可用，未能核验。</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/stablyai/orca">Orca</a> · 今日仍在打磨智能体操作细节</h3>
+        <p>这里的 Orca 指 stablyai/orca 项目。12 月 31 日的提交修正了终端智能体的推理强度传递：界面显示的等级现在会与实际启动参数一致。12 月 30 日发布的 <a href="https://github.com/stablyai/orca/releases/tag/v1.4.328">v1.4.328</a> 是最近一个正式桌面版本。</p>
+        <p class="meta"><a href="https://github.com/stablyai/orca/commit/69b43b502ff5ef62c8d625c2f0a9c934da131d15">12 月 31 日相关提交</a> · <a href="https://api.github.com/repos/stablyai/orca/releases?per_page=10">发布记录</a>。这是项目动态，不是某位个人的发言。</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ThariqS">Thariq Shihipar</a> · 公开代码聚焦每日简报自动化</h3>
+        <p>以能确认身份的 GitHub 账号 ThariqS 检索，最近找到的公开代码活动是 10 月 18 日参与 <a href="https://github.com/ThariqS/ai-newtab/commit/dfb819206aaa806e42578efaa9d42be518d48c71">AI New Tab</a>：每天生成一次晨间简报，并为断流重连、网页抓取超时和失败恢复补上处理。没有找到更新于 12 月 31 日的公开代码；X 等社交动态本次无法核验。</p>
+      </article>
+      <article>
+        <h3>补充观察 · Jose Valim、Elixir 与 Chris McCord</h3>
+        <p>Elixir/Nx 的 <a href="https://github.com/elixir-nx/scholar/commits/main">Scholar</a> 在 12 月 30 日仍有机器学习工具库提交；当日一项变更为各特征返回中心化假设位置，提交作者是 Filip Nowakowicz。Jose Valim 自己的 <a href="https://github.com/josevalim/lynx/commits/main">Lynx</a> 也在 12 月 30 日更新了定理测试。Chris McCord 的公开事件流最近可见记录为 12 月 18 日，涉及 Phoenix/Bandit；本次未核实到新的 AI 专项发布。</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>今日要点</h2>
+      <ul>
+        <li><a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0rc1">vLLM-Omni 0.36.0rc1</a> 把实时语音会话、同步音视频和语音克隆优化放进同一推理栈。</li>
+        <li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2">Hermes Agent 12 月 30 日 canary</a> 的更新集中在桌面项目上下文、子智能体结果状态与会话压缩。</li>
+        <li><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.23">OpenClaw 12 月 29 日版本</a> 汇集 209 个提交、183 个 PR 和 69 位贡献者；这是协作规模，不等于用户数或单日发布量。</li>
+        <li>从 <a href="https://api.github.com/search/repositories?q=ai+stars%3A%3E1000&amp;sort=stars&amp;order=desc&amp;per_page=20">GitHub 星标快照</a>看，助手、工作流、图像生成和本地模型界面都保持活跃；星标只能作关注度线索，不能替代实际使用数据。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>前沿技术</h2>
+      <article>
+        <h3>语音与视频：从请求响应走向实时会话</h3>
+        <p>12 月 26 日发布的 <a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0rc1">vLLM-Omni v0.36.0rc1</a> 为 MiniCPM-o 4.5 和 PersonaPlex 增加 Live sessions；模型可以自行判断何时听、何时说，客户端不必标记每次轮次边界。版本还加入实时视频模型，并报告 Qwen3-TTS Base 声音克隆在单设备基准中首个音频包中位耗时下降：A100 为 13%，Ascend A3 为 34%。这些是项目发布说明里的特定配置结果，不应外推为所有硬件上的普遍加速。</p>
+      </article>
+      <article>
+        <h3>长任务：保留子任务状态，而不只拼接文本</h3>
+        <p><a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2">Hermes Agent 1.1.2 canary</a> 改进子智能体停止原因和被打断指令的传递，也更新了压缩阶段的状态处理。评估长任务时，除了最终答案，还应记录子任务是否完成、是否被打断、压缩后哪些约束仍然有效。</p>
+      </article>
+      <article>
+        <h3>智能体配置：界面承诺要与实际执行一致</h3>
+        <p>Orca 12 月 31 日的修复让终端智能体实际使用用户在界面选择的推理强度。这个改动很小，却指出一个基础可靠性问题：模型、账号、权限和推理等级等配置，应在交接与恢复后继续可见、可核对，并与执行参数一致。</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>热点项目</h2>
+      <p class="meta">GitHub 星标数为 12 月 31 日 API 快照，可能随时间变化；项目推送时间是代码活动信号，不等同正式版本发布日期。</p>
+      <ul>
+        <li><a href="https://github.com/openclaw/openclaw">OpenClaw</a>（约 39.7 万星）：跨设备、跨消息平台的个人智能体项目。最近正式发布为 <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.23">v2026.12.23，12 月 29 日</a>；截至本次快照，仓库仍有 12 月 31 日推送。</li>
+        <li><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>（约 27.8 万星）：面向持续使用和可复用技能的智能体，12 月 30 日发布桌面 canary，包含项目选择、会话与子智能体状态改进。</li>
+        <li><a href="https://github.com/vllm-project/vllm-omni">vLLM-Omni</a>（约 0.87 万星）：统一服务多模态模型，适合关注低延迟音频、实时视频和语音克隆的推理团队；最新候选版本为 12 月 26 日的 0.36.0rc1。</li>
+        <li><a href="https://github.com/langgenius/dify">Dify</a>（约 16.4 万星）：为团队构建智能体工作流与 RAG 应用，支持云端、VPC 或自托管；仓库最近推送日期为 12 月 30 日。</li>
+        <li><a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>（约 15.4 万星）：节点式扩散模型界面和 API，适合把图像、视频生成流程拆成可复用步骤；最近推送日期为 12 月 31 日。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>前沿话题</h2>
+      <article>
+        <h3>如何评测能被打断、恢复和交接的智能体？</h3>
+        <ul>
+          <li><b>实时会话：</b>测量用户插话后旧回复停止的延迟，而不只测首个音频包耗时；对照 <a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0rc1">Live sessions</a> 的模型和设备范围。</li>
+          <li><b>子任务：</b>记录每个子智能体的完成、失败、停止原因和被打断指令；检查这些状态能否穿过压缩和恢复，参照 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2">Hermes 的更新</a>设计测试。</li>
+          <li><b>配置：</b>确认重新打开任务后账号、权限和推理选项没有悄悄变化；执行日志应能对照用户所见配置。</li>
+          <li><b>证据：</b>分别保存仓库最近推送、正式发布和项目说明的日期，避免把 GitHub 页面更新时间写成新功能发布时间。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>热门应用</h2>
+      <p class="meta">这里按开源项目的典型用法举例；星标数不代表下载量、付费用户数或应用效果。</p>
+      <ul>
+        <li><b>个人助理：</b>用 <a href="https://github.com/openclaw/openclaw">OpenClaw</a> 把模型和常用消息入口接到一处；部署前先核对各渠道可访问的文件和工具权限。</li>
+        <li><b>持续开发与研究：</b>用 <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> 保存可复用技能和会话进度，把每个子任务的状态作为交付物一并检查。</li>
+        <li><b>图像与视频工作流：</b>用 <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> 串接生成、修图和放大节点；先保存短流程和模型版本，再扩展批量生成。</li>
+        <li><b>企业知识应用：</b>用 <a href="https://github.com/langgenius/dify">Dify</a> 组织检索、工具和人工审批，发布前检查数据源权限及回答引用。</li>
+        <li><b>本地模型入口：</b><a href="https://github.com/open-webui/open-webui">Open WebUI</a> 提供连接 Ollama 或兼容 API 的对话界面；适合先在本机试用不同模型，再决定是否开放给团队。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>观察结论</h2>
+      <article>
+        <h3>把交互连续性和证据链纳入智能体验收</h3>
+        <p>今天的项目动向不是单一模型榜单，而是系统需要在实时对话、并行子任务和多入口运行时保持状态一致。试点时可固定同一任务，分别记录中断响应、任务恢复、配置偏差与人工确认次数；涉及付款、发送或改写外部数据时，仍应保留明确审批点。</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p class="meta"><b>数据截止：</b>2026-12-31（UTC 快照）。WebSearch 返回「无法执行实时搜索」；WebFetch 请求 GitHub API 时返回「Unable to verify if domain api.github.com is safe to fetch」。因此本期改用可直接读取的公开 GitHub API、发布记录与提交记录核验；没有据此宣称已核实 X 或其他新闻站点的当日动态。</p>
+    <p class="meta"><b>人物来源：</b><a href="https://api.github.com/users/poteto/events/public?per_page=100">poteto 公开事件</a> · <a href="https://api.github.com/users/karpathy/repos?sort=updated&amp;per_page=10">Karpathy 仓库列表</a> · <a href="https://api.github.com/users/ThariqS/events/public?per_page=20">Thariq Shihipar 公开事件</a> · <a href="https://api.github.com/users/chrismccord/events/public?per_page=30">Chris McCord 公开事件</a>。</p>
+    <p class="meta"><b>发布与项目来源：</b><a href="https://github.com/stablyai/orca/releases/tag/v1.4.328">Orca v1.4.328</a> · <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.23">OpenClaw v2026.12.23</a> · <a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2">Hermes Agent canary</a> · <a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0rc1">vLLM-Omni v0.36.0rc1</a> · <a href="https://api.github.com/repos/langgenius/dify">Dify</a> · <a href="https://api.github.com/repos/Comfy-Org/ComfyUI">ComfyUI</a> · <a href="https://api.github.com/repos/open-webui/open-webui">Open WebUI</a>。功能描述按各项目的一手说明，星标为 GitHub API 快照值。</p>
+    <a href="../index.html">← 返回晨报索引</a>
+  </footer>
+</body>
+</html>
