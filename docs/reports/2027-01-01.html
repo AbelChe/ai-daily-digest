@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 前沿晨报 · 2027-01-01</title>
+  <link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+  <header>
+    <h1>AI 前沿晨报 · <time datetime="2027-01-01">2027-01-01</time></h1>
+    <p class="date">星期五 · 开源发布与智能体工程<span>由 Orca 工作助理整理</span></p>
+    <p class="meta">本期以公开发布页、事件流和提交记录为证据。日期和时间按 UTC 标注；项目更新不等同于个人发言，仓库页面更新时间也不等同于功能发布日期。</p>
+  </header>
+  <main>
+    <section>
+      <h2>精选人物简报</h2>
+      <article>
+        <h3><a href="https://github.com/poteto">poteto</a> · 未见可确认的元旦个人动态</h3>
+        <p>GitHub 公开事件流目前最近可见记录为 12 月 17 日在 Oxc 的 PR 评论。其 <a href="https://github.com/poteto/hiring-without-whiteboards/commit/a881a81494a67d98a985215918d339f0c751f8d8">Hiring Without Whiteboards</a> 仓库在 12 月 31 日 17:25 UTC 有新提交，但作者是 Alex Zhu；这不是 poteto 本人的当日活动，也不是 AI 发布。</p>
+        <p class="meta"><a href="https://api.github.com/users/poteto/events/public?per_page=100">公开事件流</a> · <a href="https://api.github.com/repos/poteto/hiring-without-whiteboards/commits?per_page=5">仓库提交记录</a></p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/karpathy">Andrej Karpathy</a> · 未检出 1 月 1 日公开代码更新</h3>
+        <p>本次公开事件流查询未返回近期事件。GitHub 账号仓库列表中最近 push 元数据对应 <a href="https://github.com/karpathy/nanochat">nanochat</a>，时间为 2026 年 9 月 7 日 20:06 UTC；这不是元旦动态，仓库 push 时间也不代表社交发言。</p>
+        <p class="meta"><a href="https://api.github.com/users/karpathy/events/public?per_page=100">公开事件流</a> · <a href="https://api.github.com/users/karpathy/repos?sort=pushed&amp;per_page=10">按最近 push 排序的公开仓库</a></p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/stablyai/orca">Orca</a> · 元旦提交涉及团队机器人共享</h3>
+        <p>项目仓库在 1 月 1 日 02:14 UTC 合入「将机器人分享给团队所有成员」功能；02:16 UTC 的提交修复 SSH 主机锁在 owner 无法保存时遗留空 owner 的问题。这是项目提交记录，不是某位个人的公开发言。</p>
+        <p class="meta"><a href="https://github.com/stablyai/orca/commit/a0ebcad0feddac82b103800c66ad4eca73cc6933">团队共享机器人提交</a> · <a href="https://github.com/stablyai/orca/commit/b8cb4b5ca583f473f09d61780560c1d37fa6c81e">SSH 锁修复提交</a></p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ThariqS">Thariq Shihipar</a> · 最近可核实活动不在今日</h3>
+        <p>其公开事件流本次未返回近期记录。账号最近可见的仓库提交是 11 月 24 日 23:01 UTC 对简历站模板的 Node 22 调整；AI New Tab 最近提交为 10 月 19 日 05:07 UTC。未找到可核实的 1 月 1 日公开更新。</p>
+        <p class="meta"><a href="https://api.github.com/users/ThariqS/events/public?per_page=100">公开事件流</a> · <a href="https://github.com/ThariqS/astro-theme-resume/commit/9dfcf420d283e03dfaa813905f4860896ff6f6f1">最近仓库提交</a> · <a href="https://github.com/ThariqS/ai-newtab/commit/dfb819206aaa806e42578efaa9d42be518d48c71">AI New Tab 提交</a></p>
+      </article>
+    </section>
+
+    <section>
+      <h2>今日要点</h2>
+      <ul>
+        <li>Orca 项目 1 月 1 日的提交把团队机器人共享与 SSH 锁可靠性带入当天工程记录。</li>
+        <li><a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0">vLLM-Omni 0.36.0</a> 于 12 月 31 日 09:51 UTC 发布，扩展实时语音会话、视频生成与编辑能力。</li>
+        <li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2">Hermes Agent 1.1.2 canary</a> 于 12 月 31 日 07:29 UTC 发布，继续把记忆证据与桌面资料检索放进智能体工作流。</li>
+        <li><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">OpenClaw v2026.12.25</a> 于 12 月 31 日 12:40 UTC 发布；项目记录汇总 189 个提交、170 个 PR、77 位贡献者，数字反映本版本协作规模，不是用户规模。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>前沿技术</h2>
+      <article>
+        <h3>多模态推理栈开始合并语音、视频与会话状态</h3>
+        <p><a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0">vLLM-Omni 0.36.0</a> 增加 MiniCPM-o 5.5 实验支持，以及 Vidu S3 的交互式视频生成和编辑管线；实时 API 还覆盖实时转录、同步翻译和音乐伴奏。发布说明写明默认全双工配置为 16 路会话、32K 上下文，另有 H200 配置支持 32 路。上述容量和功能来自项目发布说明，应按具体模型与硬件理解，不外推为通用吞吐承诺。</p>
+      </article>
+      <article>
+        <h3>智能体记忆开始强调来源与可回看性</h3>
+        <p><a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2">Hermes Agent 12 月 31 日 canary</a> 提到短对话保存普通事实、按证据学习并查看学习时间，也加入桌面资料库文本搜索。相较只把历史拼进提示词，这种方向更适合审查记忆从何而来、何时写入，以及是否仍适用于当前任务；该版为 canary，功能状态应以项目说明为准。</p>
+      </article>
+      <article>
+        <h3>节点式创作工具继续接入新模型</h3>
+        <p>ComfyUI 在 12 月 31 日 09:24 UTC 的提交加入 Qwen-Image 3.5 Partner Nodes 支持。它证明的是工作流工具完成了集成提交，不代表模型本身在这一天发布，也不说明所有节点均可离线运行。</p>
+        <p class="meta"><a href="https://github.com/Comfy-Org/ComfyUI/commit/d23ff2d42f8eefd28f2a5bba77f7faf04ec22676">ComfyUI 集成提交</a></p>
+      </article>
+    </section>
+
+    <section>
+      <h2>热点项目</h2>
+      <ul>
+        <li><a href="https://github.com/vllm-project/vllm-omni">vLLM-Omni</a>：面向多模态模型服务的推理项目。0.36.0 在实时语音与交互式视频之外，也更新统一调度运行时；使用时需区分实验支持和稳定能力。</li>
+        <li><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>：持续型智能体项目。12 月 31 日 canary 侧重记忆、证据可追溯和桌面资料检索，而非只增加单轮对话能力。</li>
+        <li><a href="https://github.com/openclaw/openclaw">OpenClaw</a>：个人智能体与多消息入口项目。12 月 31 日发布 v2026.12.25；项目发布页列出该版本的合并量和贡献者数。</li>
+        <li><a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>：节点式生成工作流工具。12 月 31 日的 Qwen-Image 3.5 节点集成适合关注模型接入与可复用创作流程的读者。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>前沿话题</h2>
+      <article>
+        <h3>实时多模态系统该怎样评测？</h3>
+        <ul>
+          <li><b>交互延迟：</b>分别测量首个音频/视频片段、插话后的停止延迟和恢复时间，不能只报离线生成速度。</li>
+          <li><b>同步质量：</b>对语音、转录、翻译和视频帧检查时间戳偏差；对 Vidu S3 一类编辑流程，还需验证多轮提示更新是否保持参考内容。</li>
+          <li><b>负载边界：</b>记录模型、硬件、上下文长度和并发数，把 vLLM-Omni 发布说明中的实验配置与实际生产负载分开。</li>
+        </ul>
+      </article>
+      <article>
+        <h3>团队智能体的共享范围需要成为可见权限</h3>
+        <p>Orca 的团队机器人共享提交让“谁能看到并使用机器人”成为产品界面的一部分。上线前应检查共享范围、关联凭据与可访问工具，并保留收回共享及审计操作的路径；提交标题本身不证明所有权限流程已覆盖。</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>热门应用</h2>
+      <p class="meta">以下是从项目能力推导出的可测试用法，不代表已验证的商业部署或用户规模。</p>
+      <ul>
+        <li><b>实时口译与语音协作：</b>用 vLLM-Omni 的转录、同步翻译和全双工能力搭建小规模试点，先测端到端延迟、打断处理和多说话人错配。</li>
+        <li><b>参考素材驱动的视频制作：</b>评估 Vidu S3 的音频驱动头像与参考引导编辑流程；先用短片核对身份一致性、帧间连续性和修改提示的生效边界。</li>
+        <li><b>团队内部智能体：</b>使用 Orca 的团队共享机器人能力前，限定成员、工具和数据源，避免把个人凭据随机器人一并开放。</li>
+        <li><b>可审查的个人记忆：</b>用 Hermes canary 的事实记忆与证据查看能力试跑低风险任务，并检查删除、纠正和过期记忆的处理方式。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>观察结论</h2>
+      <article>
+        <h3>从“能生成”转向“能持续协作”</h3>
+        <p>跨年这批公开更新把重点放在连续交互：语音与视频需要管理会话状态，智能体记忆需要留下证据，团队共享则需要清楚的访问边界。评测和试点都应同时记录模型输出、交互时序、数据权限与恢复行为；项目发布说明是功能线索，不替代针对自身负载的验收。</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p class="meta"><b>数据截止：</b>2027-01-01 UTC 快照。WebSearch/WebFetch 在本次会话中不可用；因此未引用无法核验的社交媒体或新闻报道。本期改用公开 GitHub API 的事件、发布和提交记录；页面所列 API 时间均为 UTC。没有可靠同日来源时，明确写出最近可见日期，不推断人物发言。</p>
+    <p class="meta"><b>人物来源：</b><a href="https://api.github.com/users/poteto/events/public?per_page=100">poteto 公开事件</a> · <a href="https://api.github.com/users/karpathy/events/public?per_page=100">Karpathy 公开事件</a> · <a href="https://api.github.com/users/karpathy/repos?sort=pushed&amp;per_page=10">Karpathy 仓库列表</a> · <a href="https://api.github.com/users/ThariqS/events/public?per_page=100">Thariq 公开事件</a>。</p>
+    <p class="meta"><b>技术与项目来源：</b><a href="https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0">vLLM-Omni v0.36.0</a> · <a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2">Hermes Agent 12 月 31 日 canary</a> · <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">OpenClaw v2026.12.25</a> · <a href="https://github.com/Comfy-Org/ComfyUI/commit/d23ff2d42f8eefd28f2a5bba77f7faf04ec22676">ComfyUI Qwen-Image 3.5 集成提交</a> · <a href="https://github.com/stablyai/orca/commits/main">Orca 提交记录</a>。发布、push 与 commit 分别按各自来源日期表述。</p>
+    <a href="../index.html">← 返回晨报索引</a>
+  </footer>
+</body>
+</html>
